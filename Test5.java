@@ -3,6 +3,9 @@ import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.firefox.FirefoxDriver;
 import org.openqa.selenium.WebElement;
+
+
+
 public class Test5 {
 	// automatic checking the new registation 
 	public static void main(String [] args) {
